@@ -2,11 +2,11 @@
     "TipoValor": "4 Bytes",
     "Modulo": "rfclient.exe",
     "Offsets": [
-        "10",
-        "70",
-        "2C",
+        "0",
+        "20C",
+        "4",
         "1408"
     ],
-    "EnderecoBase": "00A4D298",
-    "Versao": 8
+    "EnderecoBase": "009E98B8",
+    "Versao": 9
 }
