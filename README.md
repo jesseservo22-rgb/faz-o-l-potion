@@ -44,12 +44,6 @@ Baixe o pacote ZIP da versão desejada e extraia **todo o conteúdo** para uma p
 
 O aplicativo é publicado como executável autocontido; não é necessário instalar o runtime do .NET separadamente.
 
-## Atualizações dos ponteiros
-
-O arquivo de configuração remoto fica em:
-
-[`Config/Ponteiros.json`](https://github.com/jesseservo22-rgb/faz-o-l-potion/blob/main/Config/Ponteiros.json)
-
 Ao iniciar, o aplicativo pode verificar se há uma versão mais recente da configuração e solicitar confirmação antes de atualizá-la. A configuração local é utilizada quando não há conexão disponível.
 
 ## Aviso
