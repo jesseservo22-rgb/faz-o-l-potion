@@ -1,13 +1,17 @@
 {
   "TipoValor": "4 Bytes",
   "Modulo": "rfclient.exe",
+  "EnderecoBase": "00AFA8D8",
   "Offsets": [
-    "54",
-    "7C",
-    "28",
-    "44C",
-    "1408"
+    "2C",
+    "4",
+    "214",
+    "4",
+    "1238"
   ],
-  "EnderecoBase": "00A448B8",
-  "Versao": 12
+  "HPAtual": "0",
+  "HPMaximo": "4",
+  "PesoAtual": "1C",
+  "PesoMaximo": "20",
+  "Versao": 15
 }
