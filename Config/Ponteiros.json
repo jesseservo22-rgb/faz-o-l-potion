@@ -3,15 +3,17 @@
   "Modulo": "rfclient.exe",
   "EnderecoBase": "00B1B8D8",
   "Offsets": [
-    "2C",
+    "54",
     "4",
     "1EC",
-    "2C",
+    "4",
     "1238"
   ],
   "HPAtual": "0",
   "HPMaximo": "4",
+  "SPAtual": "8",
+  "SPMaximo": "C",
   "PesoAtual": "1C",
   "PesoMaximo": "20",
-  "Versao": 15
+  "Versao": 16
 }
